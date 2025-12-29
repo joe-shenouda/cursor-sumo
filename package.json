@@ -1,0 +1,22 @@
+{
+  "name": "gun-relay-server",
+  "version": "1.0.0",
+  "description": "A dedicated GunDB relay for Cursor Sumo",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "gun": "^0.2020.1239"
+  },
+  "engines": {
+    "node": ">=16.x"
+  },
+  "keywords": [
+    "gun",
+    "gundb",
+    "relay",
+    "p2p"
+  ]
+}
